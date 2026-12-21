@@ -13,6 +13,8 @@ everyone here and anyone who uses Reika in their local AI workflow.
   pages and the localized documentation site ([#700](https://github.com/alexwkleung/reika/pull/700)).
 - [@zlc-131](https://github.com/zlc-131): Simplified Chinese translation of the support page
   ([#784](https://github.com/alexwkleung/reika/pull/784)).
+- [@CoolCoder54323](https://github.com/CoolCoder54323): local `tesseract` OCR for images on Linux
+  ([#1239](https://github.com/alexwkleung/reika/pull/1239)).
 
 ## Reviews, reports and testing
 

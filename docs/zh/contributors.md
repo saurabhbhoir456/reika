@@ -10,6 +10,7 @@ Reika 由一位开发者构建和维护，也有不少人帮助它变得更好�
 
 - [@xiaoyu607](https://github.com/xiaoyu607)：安装前页面的简体中文翻译，以及文档站点的本地化（[#700](https://github.com/alexwkleung/reika/pull/700)）
 - [@zlc-131](https://github.com/zlc-131)：支持页面的简体中文翻译（[#784](https://github.com/alexwkleung/reika/pull/784)）
+- [@CoolCoder54323](https://github.com/CoolCoder54323)：在 Linux 上使用本地 `tesseract` 对图片进行 OCR（[#1239](https://github.com/alexwkleung/reika/pull/1239)）
 
 ## 审查、报告与测试
 

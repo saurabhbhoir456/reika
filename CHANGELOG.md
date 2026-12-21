@@ -115,6 +115,10 @@ keys, commands and tools. Reika is 0.x, so a minor version may change behavior a
   swallowed the lines after it. The tail now starts at the beginning of the paragraph it cut into
   and keeps a cut fence's opening line (#1223).
 
+### Contributors
+
+- @CoolCoder54323: local `tesseract` OCR for images on Linux (#1239)
+
 ## [0.19.0] - 2026-12-19
 
 ### Added
